@@ -1,0 +1,83 @@
+{
+  "tiers": [
+    {
+      "id": "embedded",
+      "label": "Embedded",
+      "summary": "Ships with the app and works without an API key."
+    },
+    {
+      "id": "optional",
+      "label": "Optional",
+      "summary": "A native entry point appears when the platform and account support it."
+    },
+    {
+      "id": "self",
+      "label": "Self-configured",
+      "summary": "No platform-level assistant is embedded; you connect your own provider."
+    }
+  ],
+  "platformRows": [
+    {
+      "platformId": "ios",
+      "tier": "embedded",
+      "assistant": "Apple Intelligence",
+      "apiKeyRequired": false,
+      "note": "Uses the FoundationModels framework on supported devices."
+    },
+    {
+      "platformId": "macos",
+      "tier": "embedded",
+      "assistant": "Apple Intelligence",
+      "apiKeyRequired": false,
+      "note": "Uses the FoundationModels framework on supported Macs."
+    },
+    {
+      "platformId": "android",
+      "tier": "self",
+      "assistant": "None embedded",
+      "apiKeyRequired": true,
+      "note": "Vendor assistants do not expose a public third-party model API."
+    },
+    {
+      "platformId": "windows",
+      "tier": "optional",
+      "assistant": "Windows Copilot entry",
+      "apiKeyRequired": true,
+      "note": "Fluent entry point; requests go to your OpenAI-compatible endpoint."
+    },
+    {
+      "platformId": "harmonyos",
+      "tier": "optional",
+      "assistant": "Xiaoyi (Pangu)",
+      "apiKeyRequired": true,
+      "note": "Requires Huawei developer qualification; otherwise use your own endpoint."
+    },
+    {
+      "platformId": "linux",
+      "tier": "self",
+      "assistant": "None embedded",
+      "apiKeyRequired": true,
+      "note": "No system-level assistant; connect an OpenAI-compatible provider."
+    }
+  ],
+  "providers": [
+    "Qwen",
+    "DeepSeek",
+    "ChatGPT",
+    "Yuanbao",
+    "Claude",
+    "Gemini",
+    "GLM",
+    "Kimi",
+    "Wenxin",
+    "Grok",
+    "StepFun",
+    "MiniMax",
+    "Custom OpenAI-compatible endpoint"
+  ],
+  "capabilities": [
+    "Generate a task tree from a goal description",
+    "Multi-turn conversation inside a goal",
+    "Parse text, Markdown, PDF and DOCX attachments"
+  ]
+}

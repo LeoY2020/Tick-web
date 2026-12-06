@@ -1,0 +1,159 @@
+{
+  "entries": [
+    {
+      "version": "Unreleased",
+      "commit": "e7eb3a7",
+      "date": "2026-12-05",
+      "platforms": ["android"],
+      "changes": [
+        { "type": "Added", "text": "Fluid interaction pass: spring press feedback, haptics, bottom sheets and optical letter spacing." }
+      ]
+    },
+    {
+      "version": "Unreleased",
+      "commit": "04a71cd",
+      "date": "2026-12-05",
+      "platforms": ["android"],
+      "changes": [
+        { "type": "Added", "text": "Persistence survives uninstall through Documents/Tick with all-files access." },
+        { "type": "Added", "text": "Bezier progress animation for goal completion." }
+      ]
+    },
+    {
+      "version": "Unreleased",
+      "commit": "bed24cf",
+      "date": "2026-12-05",
+      "platforms": ["android"],
+      "changes": [
+        { "type": "Changed", "text": "Empty states now use the Material 3 Expressive extended FAB." }
+      ]
+    },
+    {
+      "version": "Unreleased",
+      "commit": "be3d867",
+      "date": "2026-12-05",
+      "platforms": ["android"],
+      "changes": [
+        { "type": "Changed", "text": "Adopted more Material 3 Expressive components: loading indicator, floating toolbar, split button, carousel, ListItem and MaterialShapes." }
+      ]
+    },
+    {
+      "version": "Unreleased",
+      "commit": "f1f9699",
+      "date": "2026-12-05",
+      "platforms": ["android"],
+      "changes": [
+        { "type": "Fixed", "text": "Adapted to the Material3 1.5 ExposedDropdownMenu API." }
+      ]
+    },
+    {
+      "version": "Unreleased",
+      "commit": "3bc7073",
+      "date": "2026-12-05",
+      "platforms": ["android"],
+      "changes": [
+        { "type": "Changed", "text": "Upgraded to AGP 9.1.1, Gradle 9.3.1 and Kotlin 2.3.21 with compileSdk 37." }
+      ]
+    },
+    {
+      "version": "Unreleased",
+      "commit": "c45cd6c",
+      "date": "2026-12-05",
+      "platforms": ["android"],
+      "changes": [
+        { "type": "Added", "text": "Full adoption of Material 3 Expressive across the Android interface." }
+      ]
+    },
+    {
+      "version": "1.0.0 beta1",
+      "commit": "6911f3b",
+      "date": "2026-10-02",
+      "platforms": ["macos"],
+      "changes": [
+        { "type": "Changed", "text": "macOS CI now packages an unsigned DMG with an Applications symlink and uploads it as an artifact." }
+      ]
+    },
+    {
+      "version": "1.0.0 beta1",
+      "commit": "be45190",
+      "date": "2026-10-02",
+      "platforms": ["linux", "harmonyos"],
+      "changes": [
+        { "type": "Changed", "text": "Version identifiers unified from 1.0.1 alpha1 to 1.0.0 beta1." }
+      ]
+    },
+    {
+      "version": "1.0.0 beta1",
+      "commit": "2d1aca3",
+      "date": "2026-10-02",
+      "platforms": ["windows"],
+      "changes": [
+        { "type": "Fixed", "text": "Deleted tasks use the deletion color instead of TextDecorations, resolving a CS0433 build conflict." }
+      ]
+    },
+    {
+      "version": "1.0.0 beta1",
+      "commit": "7e163c9",
+      "date": "2026-10-02",
+      "platforms": ["harmonyos"],
+      "changes": [
+        { "type": "Added", "text": "Centralized glossary with eight-language localization and complete four-state task handling." }
+      ]
+    },
+    {
+      "version": "1.0.0 beta1",
+      "commit": "f3007b8",
+      "date": "2026-10-02",
+      "platforms": ["linux"],
+      "changes": [
+        { "type": "Added", "text": "Completed four task states and eight-language localization." }
+      ]
+    },
+    {
+      "version": "1.0.0 beta1",
+      "commit": "9e135a8",
+      "date": "2026-10-02",
+      "platforms": ["android"],
+      "changes": [
+        { "type": "Fixed", "text": "Completed four-state task display, improved delete confirmation and added eight-language copy." }
+      ]
+    },
+    {
+      "version": "1.0.0 beta1",
+      "commit": "eb44bd9",
+      "date": "2026-10-02",
+      "platforms": ["windows"],
+      "changes": [
+        { "type": "Fixed", "text": "Completed unfinished, completed, semi-completed and deleted states with eight-language copy." }
+      ]
+    },
+    {
+      "version": "1.0.0 beta1",
+      "commit": "793c61b",
+      "date": "2026-10-02",
+      "platforms": ["ios", "macos"],
+      "changes": [
+        { "type": "Fixed", "text": "Fixed an unresponsive add-goal action, swipe action order and a disappearing delete confirmation." },
+        { "type": "Changed", "text": "Completed four-state task handling and localization." }
+      ]
+    },
+    {
+      "version": "1.0.0 beta1",
+      "commit": "969fc87",
+      "date": "2026-09-30",
+      "platforms": ["shared"],
+      "changes": [
+        { "type": "Fixed", "text": "Application data backup now writes in 3 KB chunks, removing the capacity limit that failed once a task list grew." }
+      ]
+    },
+    {
+      "version": "1.0.0 beta1",
+      "commit": "02d19af",
+      "date": "2026-09-27",
+      "platforms": ["windows"],
+      "changes": [
+        { "type": "Changed", "text": "Windows version identifier set to 1.0.0 beta1." }
+      ]
+    }
+  ]
+}

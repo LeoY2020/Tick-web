@@ -1,0 +1,88 @@
+{
+  "platforms": [
+    {
+      "id": "ios",
+      "name": "iOS",
+      "directory": "ios/",
+      "language": "Swift",
+      "framework": "SwiftUI",
+      "designLanguage": "Apple Human Interface Guidelines",
+      "ciWorkflow": ".github/workflows/ios-build.yml",
+      "ciRunner": "xcode-27",
+      "artifact": "Unsigned .ipa + tests",
+      "buildCommand": "Open ios/ in Xcode, or run the iOS workflow.",
+      "aiTier": "embedded",
+      "dataLayer": "SwiftData + iCloud"
+    },
+    {
+      "id": "macos",
+      "name": "macOS",
+      "directory": "macos/",
+      "language": "Swift",
+      "framework": "SwiftUI",
+      "designLanguage": "Apple Human Interface Guidelines",
+      "ciWorkflow": ".github/workflows/macos-build.yml",
+      "ciRunner": "xcode-27",
+      "artifact": "Unsigned app + tests (DMG artifact)",
+      "buildCommand": "Open macos/ in Xcode, or run the macOS workflow.",
+      "aiTier": "embedded",
+      "dataLayer": "SwiftData + iCloud"
+    },
+    {
+      "id": "android",
+      "name": "Android",
+      "directory": "android/",
+      "language": "Kotlin",
+      "framework": "Jetpack Compose",
+      "designLanguage": "Material 3 + eight skin themes",
+      "ciWorkflow": ".github/workflows/android-build.yml",
+      "ciRunner": "ubuntu-latest",
+      "artifact": "Debug APK + unit tests",
+      "buildCommand": "cd android && ./gradlew assembleDebug",
+      "aiTier": "self",
+      "dataLayer": "Room"
+    },
+    {
+      "id": "windows",
+      "name": "Windows",
+      "directory": "windows/",
+      "language": "C#",
+      "framework": "WinUI 3",
+      "designLanguage": "Fluent Design System",
+      "ciWorkflow": ".github/workflows/windows-build.yml",
+      "ciRunner": "windows-latest",
+      "artifact": "Release build (.NET 8)",
+      "buildCommand": "dotnet build windows/",
+      "aiTier": "optional",
+      "dataLayer": "Local application data folder"
+    },
+    {
+      "id": "harmonyos",
+      "name": "HarmonyOS",
+      "directory": "harmonyos/",
+      "language": "ArkTS",
+      "framework": "ArkUI",
+      "designLanguage": "HarmonyOS Design",
+      "ciWorkflow": "Built locally (closed toolchain)",
+      "ciRunner": "DevEco Studio 5",
+      "artifact": "HAP built on a DevEco Studio machine",
+      "buildCommand": "Open harmonyos/ in DevEco Studio 5 and build.",
+      "aiTier": "optional",
+      "dataLayer": "Local application storage"
+    },
+    {
+      "id": "linux",
+      "name": "Linux",
+      "directory": "linux/",
+      "language": "C++",
+      "framework": "Qt 6",
+      "designLanguage": "Adaptive GNOME / KDE themes",
+      "ciWorkflow": ".github/workflows/linux-build.yml",
+      "ciRunner": "ubuntu-latest",
+      "artifact": "Qt 6 executable",
+      "buildCommand": "cmake -S linux -B linux/build && cmake --build linux/build",
+      "aiTier": "self",
+      "dataLayer": "SQLite"
+    }
+  ]
+}

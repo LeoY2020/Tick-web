@@ -1,0 +1,13 @@
+{
+  "skins": [
+    { "id": "emerald", "name": "Emerald Green", "hex": "#2E7D5B", "translucent": false, "note": "Deep green with a calm, grounded surface." },
+    { "id": "azure", "name": "Azure", "hex": "#2F6FED", "translucent": false, "note": "Clear blue with a high-contrast primary action." },
+    { "id": "indigo", "name": "Indigo", "hex": "#4B4FA8", "translucent": false, "note": "Muted violet-blue that stays legible in dark mode." },
+    { "id": "lemon", "name": "Lemon Yellow", "hex": "#E8C33A", "translucent": false, "note": "Warm yellow paired with dark ink for contrast." },
+    { "id": "sky", "name": "Sky Blue", "hex": "#3FA9DC", "translucent": false, "note": "Light blue that keeps surfaces airy." },
+    { "id": "vibrant-orange", "name": "Vibrant Orange", "hex": "#F26B2A", "translucent": false, "note": "Saturated orange for strong emphasis." },
+    { "id": "glass-orange", "name": "Glass Orange", "hex": "#F2843C", "translucent": true, "note": "Semi-transparent orange material with blur." },
+    { "id": "lake-blue", "name": "Lake Blue", "hex": "#2C7A9B", "translucent": false, "note": "Teal-leaning blue with a soft, natural tone." }
+  ],
+  "note": "Swatches are representative renderings of the named themes, not official brand assets."
+}
