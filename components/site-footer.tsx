@@ -11,6 +11,20 @@ export function SiteFooter() {
               <span>Tick</span>
             </Link>
             <p>A cross-platform todo app built on goals and an unlimited task tree. Documentation for the open-source project.</p>
+            <a
+              className="footer-badge"
+              href={site.netlifyUrl}
+              target="_blank"
+              rel="noreferrer"
+            >
+              <img
+                src="https://www.netlify.com/img/global/badges/netlify-color-accent.svg"
+                alt="Deploys by Netlify"
+                width={134}
+                height={32}
+                loading="lazy"
+              />
+            </a>
           </div>
 
           <nav className="footer-links" aria-label="Project links">
